@@ -1,0 +1,16 @@
+{
+  "ignorePatterns": ["build/**"],
+  "overrides": [
+    {
+      "files": ["*.mts"],
+      "extends": [
+        "plugin:@typescript-eslint/eslint-recommended",
+        "plugin:@typescript-eslint/recommended"
+      ]
+    },
+    {
+      "files": ["*.mjs"],
+      "extends": ["athom", "prettier"]
+    }
+  ]
+}

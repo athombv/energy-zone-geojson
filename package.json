@@ -1,0 +1,30 @@
+{
+  "name": "energy-zone-geojson",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "build": "rm -rf build && mkdir build && npm ci && tsc && cp -r index.mjs package.json package-lock.json world.geojson build && cd build && npm ci --omit=dev"
+  },
+  "author": "Athom B.V.",
+  "license": "AGPL-3.0",
+  "dependencies": {
+    "@turf/turf": "^7.0.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node20": "^20.1.6",
+    "@types/node": "^20.19.10",
+    "@typescript-eslint/eslint-plugin": "^8.39.1",
+    "@typescript-eslint/parser": "^8.39.1",
+    "eslint": "^8.57.1",
+    "eslint-config-athom": "^3.1.5",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-jsdoc": "^1.3.3",
+    "typescript": "^5.9.2"
+  }
+}
